@@ -1,0 +1,6 @@
+{
+  "name": "Agendamento de Massagem",
+  "description": "Sistema completo para marcação de horários de massagem com bloqueio inteligente de conflitos e painel administrativo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
